@@ -1,338 +1,273 @@
-# ⬡ Sarang Cyber Command Center
+# Sarang Chaudhari — Cyber Command Center Portfolio
 
-> A cybersecurity-themed, interactive developer portfolio that simulates a **Kali Linux terminal** environment.
-> Recruiters and visitors explore your work through real shell commands and simulated penetration-testing tools — all running in the browser.
-
-<div align="center">
-
-**React 18** · **Vite 7** · **CSS Modules** · **Zero UI Libraries**
-
-[![Deploy to Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](#-deployment)
-[![Deploy to Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)](#-deployment)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222?style=for-the-badge&logo=github&logoColor=white)](#-deployment)
-
-</div>
+A premium, technically distinctive portfolio built as a Kali Linux-inspired terminal interface. Not a template. Not a standard developer portfolio.
 
 ---
 
-## ✨ Highlights
+## Who Is This
 
-| Feature | Description |
-|---|---|
-| 🖥️ **Boot Sequence** | Animated boot screen mimicking a Kali Linux startup |
-| ⌨️ **Interactive Terminal** | Command parser with history (↑↓), tab-completion, and filesystem navigation |
-| 🛡️ **Pentest Simulations** | Fake `nmap`, `whois`, `dirb`, `sqlmap`, `hydra` outputs tailored to your profile |
-| 🎨 **Visual GUI Mode** | Full graphical portfolio overlay (`gui` command) with projects, skills, certs & contact |
-| 🌧️ **Matrix Rain** | Toggleable Matrix-style background canvas animation |
-| 📄 **Resume Download** | One-command resume delivery (`resume`) |
-| 🥚 **Easter Eggs** | `sudo hire-sarang`, `coffee`, `hack`, `matrix` — hidden surprises |
-| 📂 **Virtual Filesystem** | `ls`, `cd`, `cat`, `pwd` — browse a simulated Linux directory tree |
+**Sarang Chaudhari**
+B.Tech — IoT, Blockchain & Cybersecurity
+Smt Indira Gandhi College Of Engineering (SIGCE), Ghansoli, Navi Mumbai
+Second-year engineering student.
+
+**GitHub:** [github.com/sarangchaudhari635-oss](https://github.com/sarangchaudhari635-oss)
+**LinkedIn:** [linkedin.com/in/sarang-chaudhari-b10942381](https://linkedin.com/in/sarang-chaudhari-b10942381)
 
 ---
 
-## 🚀 Quick Start
+## Stack
 
-```bash
-# Clone the repository
-git clone https://github.com/sarangchaudhari635-oss/sarang-portfolio.git
-cd sarang-portfolio
-
-# Install dependencies
-npm install
-
-# Start the dev server
-npm run dev
-# → http://localhost:5173
-```
+- React 18 + Vite 7
+- CSS Modules
+- JetBrains Mono / Share Tech Mono
+- Pure React — no extra UI libraries
 
 ---
 
-## 🏗️ Build for Production
+## Features
 
-```bash
-npm run build        # Output → dist/
-npm run preview      # Preview the production build locally
-```
+### Terminal Interface (Kali-Inspired)
+- Full virtual Linux filesystem with `ls`, `cd`, `pwd`, `cat`
+- 20+ built-in portfolio commands
+- Simulated pentest tools: `nmap`, `whois`, `dirb`, `sqlmap`, `hydra`
+- Command history (↑↓), TAB autocomplete, CTRL+L clear
+- Matrix rain background toggle
 
----
+### GUI Visual Mode
+- Opens with `gui` or `sudo hire-sarang`
+- Navigable sections: Identity, About, Leadership, Skills, Projects, Hackathons, Organized, CTF, Certifications, Contact
+- Live stats: 20+ Hackathons, 4 CTFs, 3 Organized, 9 Wins
+- Responsive on desktop, tablet, mobile
 
-## 📁 Project Structure
-
-```
-sarang-portfolio/
-├── public/
-│   ├── favicon.svg              Hex-logo favicon
-│   └── resume.pdf               Downloadable resume
-├── src/
-│   ├── components/
-│   │   ├── BootScreen.jsx       Animated boot sequence
-│   │   ├── BootScreen.module.css
-│   │   ├── Terminal.jsx         Core terminal emulator + command router
-│   │   ├── Terminal.module.css
-│   │   ├── GuiModal.jsx         Visual portfolio overlay (projects, skills, certs)
-│   │   ├── GuiModal.module.css
-│   │   ├── SidePanel.jsx        Right-side command reference panel
-│   │   ├── SidePanel.module.css
-│   │   ├── TopBanner.jsx        Header bar with system status indicators
-│   │   ├── TopBanner.module.css
-│   │   ├── LogPanel.jsx         Live scrolling log feed (bottom)
-│   │   ├── LogPanel.module.css
-│   │   ├── MatrixBg.jsx         Matrix rain canvas background
-│   │   ├── OutputLine.jsx       Single styled terminal output line
-│   │   └── OutputLine.module.css
-│   ├── data/
-│   │   ├── commands.js          All command outputs + pentest tool simulations
-│   │   └── filesystem.js        Virtual Linux filesystem tree + file contents
-│   ├── App.jsx                  Root component (state orchestration)
-│   ├── App.module.css
-│   ├── index.css                Global CSS variables, reset, fonts
-│   └── main.jsx                 React DOM entry point
-├── index.html                   HTML shell + Google Fonts (JetBrains Mono, Share Tech Mono)
-├── vite.config.js               Vite config (React plugin, base path)
-├── netlify.toml                 Netlify build + SPA redirect rules
-├── vercel.json                  Vercel build configuration
-└── package.json                 Scripts, dependencies, metadata
-```
+### Boot Screen + Log Panel + Side Panel
+- Animated boot sequence
+- System log panel
+- Quick-command sidebar
 
 ---
 
-## 🖥️ Available Commands
-
-### Filesystem
-
-| Command | Description |
-|---|---|
-| `ls` | List current directory contents |
-| `cd <dir>` | Change directory |
-| `pwd` | Print working directory |
-| `cat <file>` | Read file contents |
-| `clear` / `Ctrl+L` | Clear the terminal |
+## Terminal Commands
 
 ### Portfolio
+```
+whoami          Identity record
+about           Full profile & bio
+skills          Technical skills matrix
+projects        Projects overview (13 projects)
+experience      Work experience & internship
+leadership      Community leadership & ambassadorships
+hackathons      Hackathon history & stats (20+)
+organized       Hackathons I have organized (3)
+ctf             CTF competition experience (4)
+achievements    Competition wins & notable results
+research        Hardware & blockchain security research
+certs           Licenses & certifications
+contact         Social links
+resume          Download resume PDF
+gui             Open visual portfolio mode
+```
 
-| Command | Description |
-|---|---|
-| `whoami` | Identity record — name, role, college, ambassador, status |
-| `skills` | Technical skills matrix with progress bars |
-| `projects` | Projects index (8 projects) |
-| `hackathons` | Hackathon history (10 events) and achievements |
-| `certs` | Licenses & certifications |
-| `contact` | GitHub, LinkedIn & social links |
-| `resume` | Initiate secure resume download |
-| `gui` | Open visual portfolio overlay |
+### Project Commands
+```
+project glitchguard       Hardware security research framework (Rust/Xous)
+project trustprint        Silicon security research (Rust workspace)
+project authoritygraph    Solana security posture analyzer (TypeScript)
+project lifeevent         AI emergency assistance platform
+project teslearn          Multi-modal AI learning engine (7 AI formats, FastAPI)
+project mole              B2B circular economy (DeerHack 2nd Place)
+project shadowhunter      Email cybersecurity & digital footprint tool
+project nodesphere        AI visual mind-mapping & knowledge platform
+project privbadge         ZK on-chain credential system (StarkNet/Cairo)
+```
 
-### Pentest Simulations
+### Filesystem
+```
+ls              List directory
+cd <dir>        Change directory
+pwd             Print working directory
+cat <file>      Read file
+clear           Clear terminal
+```
 
-| Command | Description |
-|---|---|
-| `nmap sarang.dev` | Network reconnaissance — open ports & services |
-| `whois sarang.dev` | WHOIS domain lookup |
-| `dirb sarang.dev` | Directory brute-force scan |
-| `sqlmap sarang.dev` | Database enumeration |
-| `hydra sarang.dev` | Brute-force login attempt (always denied) |
-| `netstat` | Show active portfolio connections |
+### Pentest Tools (Simulated)
+```
+nmap sarang.dev
+whois sarang.dev
+dirb sarang.dev
+sqlmap sarang.dev
+hydra sarang.dev
+netstat
+```
 
 ### Easter Eggs
-
-| Command | Description |
-|---|---|
-| `sudo hire-sarang` | 😉 Opens the GUI modal |
-| `coffee` | ☕ Brew a virtual coffee |
-| `hack` | 🚨 ACCESS DENIED — IP logged |
-| `matrix` | Toggle Matrix rain background |
-
-### Shortcuts
-
-| Shortcut | Action |
-|---|---|
-| `↑` / `↓` | Navigate command history |
-| `Tab` | Autocomplete commands |
-| `Ctrl+L` | Clear terminal |
-
----
-
-## 🏆 Hackathon Track Record
-
-| # | Event | Venue | Date | Result |
-|---|---|---|---|---|
-| 1 | **Mumbai Hacks 2025** | NESCO, Mumbai | Dec 2025 | Participated |
-| 2 | **GDG Build & Grow AI Hackathon** | NMIMS MPSTME, Mumbai | Sep 2025 | Participated |
-| 3 | **CodeLites 2.0** | PDEA College of Engineering, Pune | Feb 2026 | Participated |
-| 4 | **AIKTC Hackatoon** | Kalsekar Technical Campus, New Panvel | — | Participated |
-| 5 | **Hardware Hackathon Unplugged 3.0** | DJ Sanghvi College of Engg. | — | Round 2 Qualified |
-| 6 | **SUSTAINX 2026** | S.I.E.S GST, Nerul | 2026 | 🥈 1st Runner-Up |
-| 7 | **PAN-IIT CTF 2025** | Online (Redfox Cybersecurity) | 2025 | Competed |
-| 8 | **Anjuman Islamia Hackathon** | AIKTC, Kalsekar | — | Participated |
-| 9 | **FlutterFlow Workshop** | FFDG Mumbai | — | Attended |
-| 10 | **Cyber Security & Blockchain Workshop** | Sanjivani University | — | Attended |
-
-## 🚀 Roles & Ambassadorships
-
-| Role | Organisation | Details |
-|---|---|---|
-| **FlutterFlow Student Ambassador** | FlutterFlow × SIGCE | Official campus representative — hosting events, speaking at clubs, and promoting FlutterFlow within the college community |
-
----
-
-## ✏️ Customisation Guide
-
-### 1. Personal Info & Commands
-
-Edit **`src/data/commands.js`**:
-
-| Export | What to change |
-|---|---|
-| `COMMANDS.whoami` | Name, role, college, location, status |
-| `COMMANDS.skills` | Skill categories and progress bars |
-| `COMMANDS.projects` | Project index listing |
-| `COMMANDS.hackathons` | Hackathon entries and results |
-| `COMMANDS.certs` | Certifications list |
-| `COMMANDS.contact` | GitHub, LinkedIn, email links |
-| `NMAP`, `WHOIS`, `DIRB`, `SQLMAP`, `HYDRA` | Simulated pentest tool outputs |
-
-### 2. Virtual Filesystem
-
-Edit **`src/data/filesystem.js`**:
-- Directory structure (`DIRS`) — folders accessible via `ls` and `cd`
-- File contents (`FILES`) — detailed project write-ups readable via `cat`
-
 ```
-Example: FILES['/home/sarang/projects/factline.txt']
+sudo hire-sarang     Opens visual portfolio
+coffee               ☕
+hack                 Try it
+matrix               Toggle matrix rain
 ```
 
-### 3. Visual GUI Modal
+---
 
-Edit **`src/components/GuiModal.jsx`**:
-- `PROJECTS` array — project cards with name, tech stack, description, and awards
-- `SKILLS` array — skill tag chips
-- `CERTS` array — certification entries
-- Contact links section at the bottom
+## Virtual Filesystem
 
-### 4. Resume
-
-Replace **`public/resume.pdf`** with your own PDF. The `resume` command links to this file automatically.
-
-### 5. Fonts
-
-The app uses [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) and [Share Tech Mono](https://fonts.google.com/specimen/Share+Tech+Mono) loaded via Google Fonts in `index.html`.
-
-### 6. Base Path
-
-If deploying to a subpath (e.g. GitHub Pages), update `base` in **`vite.config.js`**:
-
-```js
-export default defineConfig({
-  base: '/your-repo-name/',
-})
+```
+/home/sarang/
+├── about.txt
+├── profile.txt
+├── skills.txt
+├── leadership.txt
+├── achievements.txt
+├── projects/
+│   ├── glitchguard.txt
+│   ├── trustprint.txt
+│   ├── authoritygraph.txt
+│   ├── mole.txt
+│   ├── lifeevent.txt
+│   ├── teslearn.txt
+│   ├── privbadge.txt
+│   ├── shadowhunter.txt
+│   ├── nodesphere.txt
+│   ├── factline.txt
+│   ├── fundingscout.txt
+│   └── reformx.txt
+├── hackathons/
+│   ├── participated.txt
+│   ├── organized.txt
+│   ├── achievements.txt
+│   └── ctf.txt
+├── research/
+│   ├── hardware-security.txt
+│   ├── blockchain-security.txt
+│   └── cybersecurity.txt
+├── certs/
+│   └── certifications.txt
+└── experience/
+    ├── wheeltrix.txt
+    ├── aws-leader.txt
+    ├── google-ambassador.txt
+    └── flutterflow-ambassador.txt
 ```
 
-For root-level deployment (Vercel/Netlify), set `base: '/'`.
+---
+
+## Leadership & Ambassadorships
+
+| Role | Organisation | Campus |
+|------|-------------|--------|
+| AWS Student Builder Group Leader | Amazon Web Services | SIGCE |
+| Google Gemini Student Ambassador | Google | SIGCE |
+| FlutterFlow Student Ambassador | FlutterFlow | SIGCE |
+| Technical Head | College Technical Council | SIGCE |
+| Community Member | GDG MAD Mumbai | Mumbai |
+| Volunteer | GDG Goa | Goa |
+
+**FlutterFlow community event at SIGCE:** 159 participants
 
 ---
 
-## 🎨 Tech Stack
+## Hackathon Statistics
 
-| Layer | Technology |
-|---|---|
-| **Framework** | React 18 |
-| **Bundler** | Vite 7 |
-| **Styling** | CSS Modules (zero runtime CSS-in-JS) |
-| **Fonts** | JetBrains Mono · Share Tech Mono (Google Fonts) |
-| **UI Libraries** | None — pure HTML + CSS |
-| **Deployment** | Netlify / Vercel / GitHub Pages |
+| Stat | Count |
+|------|-------|
+| Hackathons Participated | 20+ |
+| CTF Competitions | 4 |
+| Hackathons Organized | 3 |
+| Competition Wins / Placements | 9 |
+
+### Notable Achievements
+- **DeerHack 2026 (Nepal)** — 2nd Position (International, 10,000+ applications, 18 teams / 10 countries) — Project: MOLE/WasteMatch
+- **SUSTAINX 2026** — 1st Runner-Up — Project: REFORMX
+- **Hardware Hackathon Unplugged 3.0** — Round 2 Qualified — Project: SYGNIX (Team Lead)
+
+### Hackathons Organized
+- Techverse Hackathon
+- SparkCodes Hackathon (8-hour offline, 100+ participants)
+- SIH Internal College Hackathon (Smart India Hackathon)
 
 ---
 
-## 🌐 Deployment
+## Featured Projects
 
-### Netlify
+| Project | Category | Repository | Highlights |
+|---------|----------|------------|------------|
+| GLITCHGUARD | Hardware Security Research | [GlitchGuard](https://github.com/sarangchaudhari635-oss/GlitchGuard) | Rust / Xous OS / Baochip-1x / Dabao board. Physical fault-injection indicators, runtime integrity & crypto verification. |
+| TRUSTPRINT | Silicon Security Research | [TRUSTPRINT](https://github.com/sarangchaudhari635-oss/TRUSTPRINT) | v0.9.0-alpha. Rust workspace. RTL parsing, waveform analysis, MMU modelling, IRIS framework. |
+| AUTHORITYGRAPH | Blockchain Security / Solana | [Authoritygraph](https://github.com/sarangchaudhari635-oss/Authoritygraph) | Evidence-first, read-only Solana authority analyzer. Program upgrades, SPL mint/freeze authorities. |
+| Mole | B2B Circular Economy | [GitHub](https://github.com/sarangchaudhari635-oss) | DeerHack 2026 Nepal 2nd Place 🥈 (10k+ applicants, 18 teams / 10 countries). Techvision 1st Runner-Up. |
+| TesLearn | EdTech / Multi-Modal AI Engine | [Teslearn](https://github.com/sarangchaudhari635-oss/Teslearn) | "Type one topic. Get a whole school." 7 generated formats (video, lab, mindmap, notes, podcast, comic, tutor). FastAPI (11 routers) + LiteLLM + SQLite. |
+| LIFEEVENT AI | Emergency Tech / AI | [LifeEvent](https://github.com/sarangchaudhari635-oss/LifeEvent) | Medical emergency journey navigation with AI situational guidance. |
+| ShadowHunter | Cybersecurity / Threat Intel | [ShadowHunter](https://github.com/sarangchaudhari635-oss/ShadowHunter) | Email security tool mapping digital footprints, breach detection & real-time risk scores. React / GSAP / Node.js. |
+| NodeSphere | AI / Visual Mind-Mapping | [NodeSphere](https://github.com/sarangchaudhari635-oss/NodeSphere) | AI-powered visual thinking canvas with dynamic branching & local-first knowledge base. React Flow / Vite. |
+| PrivBadge | Blockchain / Web3 | — | StarkNet / Cairo ZK credential system using Pedersen Hash commitments. Testnet live. |
+| REFORMX | IoT / Smart Waste | — | Smart waste bins with fill/weight sensors & anomaly detection. SUSTAINX 2026 1st Runner-Up 🥈. |
+| Factline | AI / InfoSec | — | Real-time misinformation detection with semantic narrative clustering. |
+| FundingScout | AI Agent | — | Autonomous startup funding intelligence agent using Qdrant vector memory. |
 
-The repo includes a `netlify.toml` with SPA redirect rules:
+---
+
+## Setup & Development
 
 ```bash
-# Push to a connected Git repo — auto-deploys
-# Or drag & drop the dist/ folder at netlify.com
+npm install
+npm run dev
 ```
 
-### Vercel
-
-The repo includes a `vercel.json`:
+## Production Build
 
 ```bash
-# Link the repo on vercel.com — auto-deploys
-# Or use the CLI:
-npx vercel --prod
+npm run build
 ```
 
-### GitHub Pages
+Output: `dist/`
 
-```bash
-# Build & deploy to the gh-pages branch:
-npm run deploy
-```
+## Deploy
 
-> **Note:** Ensure `base` in `vite.config.js` matches your repo name (e.g. `/sarang-portfolio/`).
-
-### Any Static Host
-
-Serve the `dist/` folder as a static site. Ensure all routes fall back to `index.html` for SPA routing.
+Configured for Netlify (`netlify.toml`) and Vercel (`vercel.json`).
 
 ---
 
-## 🧩 Architecture Overview
+## Project Structure
 
 ```
-┌──────────────────────────────────────────────────────────┐
-│                     App.jsx (Root)                        │
-│  State: booted, matrixActive, guiOpen                    │
-├──────────────────────────────────────────────────────────┤
-│                                                          │
-│  ┌─────────────┐   BootScreen.jsx                        │
-│  │  BOOT SEQ   │   Renders boot animation, then unmounts │
-│  └──────┬──────┘                                         │
-│         │ onDone                                         │
-│         ▼                                                │
-│  ┌──────────────────────────────────────────────┐        │
-│  │  TopBanner    │ System status header          │        │
-│  ├───────────────┼──────────────────────────────┤        │
-│  │  Terminal     │ SidePanel                     │        │
-│  │  (commands.js │ (clickable command shortcuts) │        │
-│  │  filesystem.js│                               │        │
-│  ├───────────────┴──────────────────────────────┤        │
-│  │  LogPanel     │ Live scrolling log feed       │        │
-│  └──────────────────────────────────────────────┘        │
-│                                                          │
-│  ┌──────────────┐                                        │
-│  │  GuiModal    │  Fullscreen visual portfolio overlay    │
-│  └──────────────┘  (projects, skills, certs, contact)    │
-│                                                          │
-│  ┌──────────────┐                                        │
-│  │  MatrixBg    │  Canvas-based Matrix rain background    │
-│  └──────────────┘                                        │
-└──────────────────────────────────────────────────────────┘
+src/
+├── components/
+│   ├── BootScreen.jsx / .module.css
+│   ├── GuiModal.jsx / .module.css
+│   ├── LogPanel.jsx / .module.css
+│   ├── MatrixBg.jsx
+│   ├── OutputLine.jsx / .module.css
+│   ├── SidePanel.jsx / .module.css
+│   ├── Terminal.jsx / .module.css
+│   └── TopBanner.jsx / .module.css
+├── data/
+│   ├── commands.js      (all terminal command outputs + project commands)
+│   └── filesystem.js    (virtual filesystem + file contents)
+├── App.jsx
+├── App.module.css
+├── index.css
+└── main.jsx
+public/
+├── resume.pdf
+├── resume.html
+└── favicon.svg
 ```
 
 ---
 
-## 📦 Scripts
+## Technical Skills
 
-| Script | Command | Description |
-|---|---|---|
-| Dev | `npm run dev` | Start Vite dev server with HMR |
-| Build | `npm run build` | Production build → `dist/` |
-| Preview | `npm run preview` | Preview the production build |
-| Deploy | `npm run deploy` | Build + deploy to GitHub Pages (`gh-pages`) |
+**Cybersecurity:** Ethical Hacking, Web App Security, Bug Bounty, Burp Suite, Nmap, Wireshark, Kali Linux, CTF, Vulnerability Research
 
----
+**Blockchain & Web3:** Solana, Starknet, Cairo, Solidity, Smart Contract Security, Pedersen Hash, ZK Commitments, NFT Architecture
 
-## 📄 License
+**Hardware & IoT:** ESP32, Embedded Systems, PCB Design, KiCad, Sensor Integration, Rust, Hardware Security Research, Fault Injection Concepts
 
-**MIT** — free to use, modify, and deploy.
+**Software Development:** Python, JavaScript, TypeScript, React, Node.js, Next.js, FastAPI, HTML, CSS, REST APIs
+
+**Cloud & Tools:** AWS, Git, GitHub, Docker, Supabase, PostgreSQL, Firebase, Vercel, Netlify, n8n, FlutterFlow
 
 ---
 
-<div align="center">
-
-**Built with ☕ and curiosity by [Sarang Chaudhari](https://github.com/sarangchaudhari635-oss)**
-
-</div>
+*Not just a student who builds websites. A student technologist working across cybersecurity, blockchain, hardware security, IoT, AI, competitive events, and developer communities.*

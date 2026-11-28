@@ -2,11 +2,11 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import OutputLine from './OutputLine'
 import styles from './Terminal.module.css'
 import { FS, FILES } from '../data/filesystem'
-import { COMMANDS, NMAP, WHOIS, DIRB, HYDRA, SQLMAP, ALL_COMMANDS } from '../data/commands'
+import { COMMANDS, PROJECT_COMMANDS, NMAP, WHOIS, DIRB, HYDRA, SQLMAP, ALL_COMMANDS } from '../data/commands'
 
 const WELCOME = [
   ['cyan',   '╔══════════════════════════════════════════════════╗'],
-  ['cyan',   '║   SARANG CYBER COMMAND CENTER  v2.4.1           ║'],
+  ['cyan',   '║   SARANG CYBER COMMAND CENTER  v3.0.0           ║'],
   ['cyan',   '║   Kali Linux 2024.2 — Encrypted Connection      ║'],
   ['cyan',   '╚══════════════════════════════════════════════════╝'],
   ['',       ''],
@@ -15,7 +15,10 @@ const WELCOME = [
   ['',       ''],
   ['yellow', '  Type "help" to see all available commands.'],
   ['dim',    '  Tip: Try "nmap sarang.dev" to discover sections.'],
+  ['dim',    '  Tip: Try "leadership", "hackathons", or "research".'],
   ['dim',    '  Tip: Use ↑↓ for history, TAB to autocomplete.'],
+  ['',       ''],
+  ['cyan',   '  20+ Hackathons  |  4 CTFs  |  3 Organized  |  9 Wins'],
   ['',       ''],
 ]
 
@@ -144,17 +147,37 @@ export default function Terminal({ onGuiOpen, onMatrixToggle }) {
       if (!arg) { addLines([['red', '  cat: missing file operand']]); return }
       const candidates = [
         `${cwdRef.current}/${arg}`,
+        `/home/sarang/${arg}`,
         `/home/sarang/projects/${arg}`,
-        `/home/sarang/blockchain/${arg}`,
-        `/home/sarang/research/${arg}`,
         `/home/sarang/hackathons/${arg}`,
+        `/home/sarang/research/${arg}`,
         `/home/sarang/certs/${arg}`,
+        `/home/sarang/experience/${arg}`,
       ]
       const data = candidates.reduce((acc, p) => acc || FILES[p], null)
       if (data) addLines(data)
       else addLines([['red', `  cat: ${arg}: No such file or directory`]])
       return
     }
+
+    // ── project <name> ────────────────────────────────────
+    if (base === 'project') {
+      const projectName = arg.toLowerCase().replace(/[^a-z]/g, '')
+      if (PROJECT_COMMANDS[projectName]) {
+        addLines(PROJECT_COMMANDS[projectName]())
+      } else if (arg) {
+        addLines([
+          ['red', `  project: ${arg}: not found`],
+          ['dim', '  Available: glitchguard trustprint authoritygraph mole lifeevent teslearn shadowhunter nodesphere privbadge'],
+        ])
+      } else {
+        addLines([['dim', '  Usage: project <name>  (e.g. project glitchguard)']])
+      }
+      return
+    }
+
+    // ── cat (also try experience/hackathons paths) ─────────
+    // (already handled above, enhanced candidate list via filesystem)
 
     // ── pentest tools ─────────────────────────────────────
     if (base === 'nmap')   { addTyped(NMAP(arg  || 'sarang.dev'), 18); return }
